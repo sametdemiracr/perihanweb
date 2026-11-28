@@ -131,6 +131,12 @@ header{text-align:center;padding:clamp(18px,4.5vh,46px) 0 clamp(14px,3.4vh,34px)
 /* disabled button: fit */
 .btn[aria-disabled=true]{padding:0 12px;letter-spacing:.12em;font-size:11px}
 
+/* content-sized cards, whole composition centered vertically */
+.wrap{justify-content:center}
+.venues{flex:none;grid-auto-rows:auto}
+.venue{justify-content:flex-start}
+.num{position:absolute;min-height:0;top:clamp(16px,2.6vh,24px);right:clamp(18px,2.6vh,30px);left:auto}
+@media(min-width:820px){.venue{padding:clamp(26px,4vh,38px) 34px}}
 /* footer */
 footer{flex:none;padding-top:clamp(10px,2vh,18px);text-align:center;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:rgba(241,232,216,.4)}
 
