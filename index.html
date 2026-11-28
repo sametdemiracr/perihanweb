@@ -16,9 +16,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@200;300&family=Caveat:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0B1519; --bg2:#101D22; --line:rgba(236,224,205,.16);
+  --bg:#0C171C; --bg2:#101D24; --line:rgba(236,224,205,.16);
   --text:#F1E8D8; --mute:rgba(241,232,216,.68);
-  --bronze:#C48B5A; --bronze-l:#DDA877; --sun:#E8873A; --sea:#1F5A66; --wine:#3B1412;
+  --bronze:#B98152; --bronze-l:#D9A877; --sun:#E8873A; --sea:#1F5A66; --wine:#3B1412;
   --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
   --logo:'Antonio','Arial Narrow',sans-serif; --script:'Caveat',cursive;
   --ease:cubic-bezier(.2,.8,.2,1);
@@ -33,8 +33,8 @@ body{
 body::before{
   content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
   background:
-    radial-gradient(60% 40% at 15% 0%,rgba(31,90,102,.35),transparent 70%),
-    radial-gradient(50% 35% at 100% 100%,rgba(196,139,90,.16),transparent 70%);
+    radial-gradient(60% 40% at 15% 0%,rgba(38,70,96,.38),transparent 70%),
+    radial-gradient(50% 35% at 100% 100%,rgba(185,129,82,.14),transparent 70%);
 }
 body::after{
   content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.22;mix-blend-mode:overlay;
@@ -82,16 +82,17 @@ header{text-align:center;padding:52px 0 40px}
 
 .yal .bg{
   background-image:url("assets/yalikavak.jpg"),
-    radial-gradient(circle at 70% 26%,#F6B25F 0 7%,#E8873A 8% 15%,rgba(232,135,58,.35) 16% 30%,transparent 46%),
-    linear-gradient(to bottom,#E39A57 0%,#C86B3D 28%,#2C6B75 52%,#143E49 78%,#0B1D24 100%);
+    radial-gradient(circle at 30% 62%,rgba(255,186,110,.55) 0 1.5%,rgba(255,170,90,.18) 3% 8%,transparent 16%),
+    radial-gradient(circle at 74% 58%,rgba(255,186,110,.5) 0 1.5%,rgba(255,170,90,.16) 3% 8%,transparent 15%),
+    linear-gradient(to bottom,#3A5F7A 0%,#27465E 30%,#16303F 62%,#0C1A22 100%);
 }
 .arn .bg{
   background-image:url("assets/arnavutkoy.jpg"),
-    radial-gradient(circle at 22% 30%,rgba(255,190,110,.55) 0 2%,transparent 9%),
-    radial-gradient(circle at 54% 22%,rgba(255,190,110,.5) 0 2%,transparent 10%),
-    radial-gradient(circle at 80% 36%,rgba(255,190,110,.5) 0 2%,transparent 9%),
-    radial-gradient(circle at 40% 52%,rgba(255,170,90,.35) 0 2%,transparent 12%),
-    linear-gradient(160deg,#5B2118 0%,#2C0F0E 55%,#120807 100%);
+    radial-gradient(circle at 22% 30%,rgba(255,190,110,.5) 0 2%,transparent 9%),
+    radial-gradient(circle at 54% 22%,rgba(255,190,110,.45) 0 2%,transparent 10%),
+    radial-gradient(circle at 80% 36%,rgba(255,190,110,.45) 0 2%,transparent 9%),
+    radial-gradient(circle at 40% 52%,rgba(255,170,90,.3) 0 2%,transparent 12%),
+    linear-gradient(160deg,#2A3F4F 0%,#172833 55%,#0B141A 100%);
 }
 .tiles{ /* subtle tile pattern on Arnavutköy */
   position:absolute;inset:0;z-index:-1;opacity:.13;mix-blend-mode:screen;
@@ -160,8 +161,8 @@ footer{margin-top:auto;padding-top:48px;text-align:center;font-size:10.5px;lette
   <header>
     <div class="eyebrow">Bodrum · İstanbul</div>
     <h1 class="logo">Şişkoperihan</h1>
-    <div class="script">sofraya hoş geldiniz</div>
-    <p class="lede">İki şube, tek sofra. Size en yakın olanı seçin.</p>
+    <div class="script">hoş geldiniz</div>
+    <p class="lede">İki şube, iki ayrı atmosfer. Size en yakın olanı seçin.</p>
   </header>
 
   <section class="venues" aria-label="Şubelerimiz">
@@ -189,7 +190,7 @@ footer{margin-top:auto;padding-top:48px;text-align:center;font-size:10.5px;lette
       <div class="num"><span>02</span><span class="status"><i></i>Yakında</span></div>
       <div class="place">İstanbul · Arnavutköy</div>
       <h2 class="vname">Şişko Perihan <em>Arnavutköy</em></h2>
-      <p class="desc">Meyhane geleneğiyle, mum ışığında uzayan akşam sofraları.</p>
+      <p class="desc">Meyhane geleneğiyle, mum ışığında uzayan akşamlar.</p>
       <p class="hours">Rezervasyon <b>11:00 – 21:00</b> · WhatsApp</p>
       <div class="actions">
         <a class="btn primary" aria-disabled="true" role="link" tabindex="-1">Web sitesi çok yakında</a>
