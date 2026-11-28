@@ -4,216 +4,216 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Şişko Perihan</title>
-<meta name="description" content="Şişko Perihan — Yalıkavak ve Arnavutköy şubelerimiz. Sofraya hoş geldiniz.">
-<meta name="theme-color" content="#F4E6D3">
+<meta name="description" content="Şişko Perihan — Yalıkavak ve Arnavutköy. Şubelerimizi keşfedin, rezervasyon için bize ulaşın.">
+<meta name="theme-color" content="#0B1519">
 <meta property="og:title" content="Şişko Perihan">
-<meta property="og:description" content="Sofraya hoş geldiniz. Şubelerimizi keşfedin.">
+<meta property="og:description" content="Yalıkavak ve Arnavutköy şubelerimiz.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://siskoperihan.com">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23D9381E'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' font-family='Georgia' font-style='italic' fill='%23F4E6D3'%3EŞ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B1519'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' font-family='Georgia' fill='%23C48B5A'%3EŞ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,100;1,9..144,400..800,100&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@200;300&family=Caveat:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cream:#F4E6D3; --cream-2:#EBD6BB; --tomato:#D9381E; --tomato-d:#B52A14;
-  --ink:#2B1710; --butter:#F2B84B; --olive:#4F5B2E; --pink:#F3B8A6;
-  --serif:'Fraunces',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+  --bg:#0B1519; --bg2:#101D22; --line:rgba(236,224,205,.16);
+  --text:#F1E8D8; --mute:rgba(241,232,216,.68);
+  --bronze:#C48B5A; --bronze-l:#DDA877; --sun:#E8873A; --sea:#1F5A66; --wine:#3B1412;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --logo:'Antonio','Arial Narrow',sans-serif; --script:'Caveat',cursive;
+  --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;overflow-x:clip}
-body{overflow-x:clip}
-.card>div:nth-child(2){min-width:0}
-.card.soon{grid-template-columns:auto 1fr}
-.card.soon .pill{position:absolute;top:14px;right:14px;padding:6px 10px;font-size:10.5px}
-.card.soon .name{margin-top:14px}
-.card.soon .city{padding-right:90px}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth}
 body{
-  min-height:100svh; background:var(--cream); color:var(--ink);
-  font-family:var(--sans); overflow-x:hidden; position:relative;
-  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  background:var(--bg);color:var(--text);font-family:var(--sans);min-height:100svh;overflow-x:clip;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);position:relative;
 }
-/* paper grain */
+/* ambient glow + grain */
 body::before{
-  content:""; position:fixed; inset:0; pointer-events:none; z-index:50; opacity:.35; mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .22 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(60% 40% at 15% 0%,rgba(31,90,102,.35),transparent 70%),
+    radial-gradient(50% 35% at 100% 100%,rgba(196,139,90,.16),transparent 70%);
 }
-/* soft blobs */
-.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0;pointer-events:none}
-.b1{width:420px;height:420px;background:var(--butter);top:-120px;right:-140px}
-.b2{width:380px;height:380px;background:var(--pink);bottom:8%;left:-160px}
+body::after{
+  content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.22;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.wrap{position:relative;z-index:2;max-width:1080px;margin:0 auto;padding:0 20px 36px;min-height:100svh;display:flex;flex-direction:column}
 
-.wrap{position:relative;z-index:2;max-width:720px;margin:0 auto;padding:28px 20px 40px;display:flex;flex-direction:column;min-height:100svh}
-
-/* hero */
-.hero{text-align:center;padding:28px 0 30px}
-.stamp{
-  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;
-  font-weight:600;color:var(--tomato);border:1.5px solid var(--tomato);padding:7px 14px;border-radius:99px;
-  animation:rise .8s .05s both;
+/* header / wordmark */
+header{text-align:center;padding:52px 0 40px}
+.eyebrow{
+  font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--bronze-l);font-weight:500;
+  display:flex;align-items:center;justify-content:center;gap:16px;animation:fade 1.2s .1s both;
 }
-.stamp i{width:6px;height:6px;border-radius:50%;background:var(--tomato)}
-h1{
-  font-family:var(--serif);font-weight:700;font-variation-settings:"SOFT" 100,"opsz" 144;
-  font-size:clamp(64px,19vw,132px);line-height:.86;letter-spacing:-.035em;margin:26px 0 0;
-  color:var(--ink);
+.eyebrow::before,.eyebrow::after{content:"";width:36px;height:1px;background:var(--bronze);opacity:.7}
+.logo{
+  font-family:var(--logo);font-weight:200;text-transform:uppercase;letter-spacing:.06em;
+  font-size:clamp(52px,15vw,112px);line-height:1;margin-top:26px;color:var(--text);
+  animation:rise 1.2s .2s both var(--ease);
 }
-h1 span{display:block;animation:rise .9s .15s both}
-h1 .l2{font-style:italic;color:var(--tomato);font-weight:800;margin-top:.02em;animation-delay:.28s;position:relative;display:inline-block}
-h1 .l2::after{
-  content:"";position:absolute;left:4%;right:2%;bottom:.02em;height:.09em;background:var(--butter);border-radius:99px;
-  z-index:-1;transform-origin:left;animation:draw .9s .9s both cubic-bezier(.2,.8,.2,1);
+.script{
+  font-family:var(--script);font-size:clamp(26px,6vw,40px);color:var(--bronze-l);margin-top:-.05em;
+  animation:rise 1.2s .38s both var(--ease);
 }
-.tag{
-  font-family:var(--serif);font-style:italic;font-size:clamp(19px,4.6vw,24px);margin-top:22px;opacity:.82;
-  animation:rise .9s .45s both;
+.lede{
+  font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(19px,4.4vw,24px);line-height:1.4;
+  color:var(--mute);max-width:30ch;margin:22px auto 0;animation:rise 1.2s .52s both var(--ease);
 }
 
-/* cards */
-.list{display:grid;gap:14px;margin-top:6px}
-.card{
-  position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;
-  padding:22px 22px 22px 20px;border-radius:30px;text-decoration:none;color:inherit;overflow:hidden;
-  border:2px solid var(--ink);box-shadow:0 5px 0 var(--ink);
-  transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s;
-  animation:rise .9s both;-webkit-tap-highlight-color:transparent;
+/* venue cards */
+.venues{display:grid;gap:18px}
+@media(min-width:820px){.venues{grid-template-columns:1fr 1fr;gap:24px}}
+.venue{
+  position:relative;isolation:isolate;border-radius:28px;overflow:hidden;min-height:520px;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:26px;
+  border:1px solid var(--line);animation:rise 1.2s both var(--ease);
+  transition:transform .6s var(--ease),border-color .4s;
 }
-.card:nth-child(1){background:var(--tomato);color:var(--cream);animation-delay:.55s}
-.card:nth-child(2){background:var(--butter);animation-delay:.68s}
-.card:nth-child(3){background:transparent;border-style:dashed;box-shadow:none;animation-delay:.81s;cursor:default}
-.card:not(.soon):hover{transform:translate(0,-4px) rotate(-.4deg);box-shadow:0 9px 0 var(--ink)}
-.card:not(.soon):active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
-.card:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
-.badge{
-  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;flex:none;
-  font-family:var(--serif);font-style:italic;font-weight:800;font-size:28px;
-  background:var(--cream);color:var(--tomato);border:2px solid var(--ink);
-}
-.card:nth-child(2) .badge{background:var(--tomato);color:var(--cream)}
-.card.soon .badge{background:transparent;color:var(--ink);border-style:dashed;opacity:.6}
-.city{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;opacity:.8}
-.name{font-family:var(--serif);font-weight:700;font-variation-settings:"SOFT" 100;font-size:clamp(23px,6vw,31px);line-height:1.05;margin-top:4px;letter-spacing:-.02em}
-.url{font-size:13.5px;margin-top:6px;opacity:.82;font-weight:500}
-.go{
-  width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--cream);
-  transition:transform .3s cubic-bezier(.2,.8,.2,1);
-}
-.card:not(.soon):hover .go{transform:rotate(-45deg) scale(1.08)}
-.go svg{width:20px;height:20px}
-.card.soon{opacity:.85}
-.pill{
-  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  padding:9px 13px;border-radius:99px;background:var(--ink);color:var(--cream);
-}
-.pill i{width:7px;height:7px;border-radius:50%;background:var(--butter);animation:pulse 1.6s infinite}
+.venue:nth-child(1){animation-delay:.65s}
+.venue:nth-child(2){animation-delay:.8s}
+.venue:hover{transform:translateY(-4px);border-color:rgba(221,168,119,.5)}
+/* backdrop (swap in real photos: assets/yalikavak.jpg, assets/arnavutkoy.jpg) */
+.bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform 1.6s var(--ease)}
+.venue:hover .bg{transform:scale(1.05)}
+.venue::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(8,14,17,.94) 0%,rgba(8,14,17,.55) 48%,rgba(8,14,17,.05) 80%)}
 
-/* marquee */
-.ribbon{
-  margin:34px -20px 0;transform:rotate(-1.6deg);background:var(--ink);color:var(--cream);overflow:hidden;
-  padding:13px 0;border-block:2px solid var(--ink);animation:rise 1s 1s both;
+.yal .bg{
+  background-image:url("assets/yalikavak.jpg"),
+    radial-gradient(circle at 70% 26%,#F6B25F 0 7%,#E8873A 8% 15%,rgba(232,135,58,.35) 16% 30%,transparent 46%),
+    linear-gradient(to bottom,#E39A57 0%,#C86B3D 28%,#2C6B75 52%,#143E49 78%,#0B1D24 100%);
 }
-.track{display:flex;width:max-content;animation:scroll 26s linear infinite}
-.track span{
-  font-family:var(--serif);font-style:italic;font-size:22px;font-weight:600;white-space:nowrap;padding-right:28px;
+.arn .bg{
+  background-image:url("assets/arnavutkoy.jpg"),
+    radial-gradient(circle at 22% 30%,rgba(255,190,110,.55) 0 2%,transparent 9%),
+    radial-gradient(circle at 54% 22%,rgba(255,190,110,.5) 0 2%,transparent 10%),
+    radial-gradient(circle at 80% 36%,rgba(255,190,110,.5) 0 2%,transparent 9%),
+    radial-gradient(circle at 40% 52%,rgba(255,170,90,.35) 0 2%,transparent 12%),
+    linear-gradient(160deg,#5B2118 0%,#2C0F0E 55%,#120807 100%);
 }
-.track b{color:var(--butter);font-style:normal;margin-right:28px}
+.tiles{ /* subtle tile pattern on Arnavutköy */
+  position:absolute;inset:0;z-index:-1;opacity:.13;mix-blend-mode:screen;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23F1E8D8' stroke-width='1'%3E%3Cpath d='M28 4c8 8 8 16 0 24-8-8-8-16 0-24zM28 28c8 8 8 16 0 24-8-8-8-16 0-24zM4 28c8-8 16-8 24 0-8 8-16 8-24 0zM28 28c8-8 16-8 24 0-8 8-16 8-24 0z'/%3E%3C/svg%3E");
+}
+.num{min-height:30px;position:absolute;top:22px;left:26px;right:26px;display:flex;justify-content:space-between;align-items:center;
+  font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:rgba(241,232,216,.85);font-weight:500}
+.status{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(8,14,17,.4);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 12px;border-radius:99px;letter-spacing:.2em;font-size:10px}
+.status i{width:6px;height:6px;border-radius:50%;background:var(--bronze-l);animation:pulse 2s infinite}
 
-/* social */
-.social{margin-top:auto;padding-top:38px;text-align:center;animation:rise 1s 1.1s both}
-.social h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:20px;opacity:.85;margin-bottom:16px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.place{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#F6D3AE;font-weight:500;text-shadow:0 1px 10px rgba(8,14,17,.6)}
+.vname{
+  font-family:var(--serif);font-weight:300;font-size:clamp(36px,9vw,50px);line-height:1.02;margin-top:10px;letter-spacing:-.01em;
+}
+.vname em{font-style:italic;color:var(--bronze-l);font-weight:300}
+.desc{font-family:var(--serif);font-size:19px;line-height:1.4;color:var(--mute);margin-top:14px;max-width:36ch}
+.hours{margin-top:16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding-top:14px;border-top:1px solid var(--line)}
+.hours b{color:var(--text);font-weight:500}
+
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;
+  text-decoration:none;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  transition:background .3s,color .3s,transform .3s var(--ease),border-color .3s;-webkit-tap-highlight-color:transparent;
+}
+.btn svg{width:16px;height:16px;flex:none;transition:transform .3s var(--ease)}
+.btn:focus-visible{outline:2px solid var(--bronze-l);outline-offset:3px}
+.primary{background:var(--bronze);color:#150C07;flex:1 1 auto}
+.primary:hover{background:var(--bronze-l)}
+.primary:hover svg{transform:translateX(4px)}
+.ghost{border:1px solid rgba(241,232,216,.38);color:var(--text);background:rgba(8,14,17,.25);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ghost:hover{background:var(--text);color:var(--bg);border-color:var(--text)}
+.btn:active{transform:scale(.97)}
+.btn[aria-disabled=true]{background:transparent;border:1px dashed rgba(241,232,216,.35);color:var(--mute);cursor:default;pointer-events:none;flex:1 1 auto}
+
+/* social + footer */
+.social{margin-top:56px;text-align:center;animation:fade 1.4s 1.1s both}
+.social h2{font-family:var(--serif);font-style:italic;font-weight:300;font-size:24px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
 .chip{
-  display:inline-flex;align-items:center;gap:10px;padding:12px 18px 12px 14px;border-radius:99px;text-decoration:none;
-  color:var(--ink);font-weight:600;font-size:15px;border:2px solid var(--ink);background:var(--cream);
-  transition:background .2s,color .2s,transform .2s;
+  display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:99px;text-decoration:none;
+  color:var(--text);border:1px solid var(--line);font-size:13px;letter-spacing:.06em;font-weight:500;
+  transition:border-color .3s,background .3s;
 }
-.chip:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
-.chip:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
-.chip svg{width:20px;height:20px}
-footer{margin-top:34px;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+.chip svg{width:18px;height:18px;color:var(--bronze-l)}
+.chip:hover{border-color:var(--bronze);background:rgba(196,139,90,.1)}
+.chip:focus-visible{outline:2px solid var(--bronze-l);outline-offset:3px}
+footer{margin-top:auto;padding-top:48px;text-align:center;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:rgba(241,232,216,.38)}
 
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes scroll{to{transform:translateX(-50%)}}
-@keyframes pulse{50%{opacity:.25;transform:scale(.7)}}
-@media (max-width:420px){
-  .card{gap:13px;padding:18px 16px 18px 14px;border-radius:26px}
-  .badge{width:50px;height:50px;font-size:24px}
-  .go{width:40px;height:40px}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pulse{50%{opacity:.3;transform:scale(.7)}}
+@media(max-width:480px){
+  .venue{min-height:500px;padding:22px;border-radius:24px}
+  .num{left:22px;right:22px}
+  .btn{padding:0 18px}
+  header{padding-top:44px}
 }
-@media (min-width:640px){
-  .wrap{padding-top:56px}
-  .card{padding:26px 26px 26px 24px}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}
-}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="blob b1"></div><div class="blob b2"></div>
-
 <main class="wrap">
-  <header class="hero">
-    <div class="stamp"><i></i>Sofraya hoş geldiniz<i></i></div>
-    <h1><span>Şişko</span><span class="l2">Perihan</span></h1>
-    <p class="tag">Bol bol, gönülden, afiyetle.</p>
+  <header>
+    <div class="eyebrow">Bodrum · İstanbul</div>
+    <h1 class="logo">Şişkoperihan</h1>
+    <div class="script">sofraya hoş geldiniz</div>
+    <p class="lede">İki şube, tek sofra. Size en yakın olanı seçin.</p>
   </header>
 
-  <nav class="list" aria-label="Şubelerimiz">
-    <a class="card" href="https://siskoperihanyalikavak.com" rel="noopener">
-      <div class="badge" aria-hidden="true">Y</div>
-      <div>
-        <div class="city">Bodrum</div>
-        <div class="name">Yalıkavak</div>
-        <div class="url">siskoperihanyalikavak.com</div>
+  <section class="venues" aria-label="Şubelerimiz">
+    <!-- YALIKAVAK -->
+    <article class="venue yal">
+      <div class="bg"></div>
+      <div class="num"><span>01</span></div>
+      <div class="place">Bodrum · Yalıkavak</div>
+      <h2 class="vname">Şişko Perihan <em>Yalıkavak</em></h2>
+      <p class="desc">Yalıkavak kıyısında, taş dokuların, sıcak ışığın ve Akdeniz gecesinin bir araya geldiği rafine bir restoran deneyimi.</p>
+      <p class="hours">Rezervasyon <b>13:00 – 21:00</b> · WhatsApp</p>
+      <div class="actions">
+        <a class="btn primary" href="https://siskoperihanyalikavak.com" rel="noopener">Siteyi keşfet
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="https://www.instagram.com/siskoperihan.yalikavak/" target="_blank" rel="noopener" aria-label="Yalıkavak Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>Instagram</a>
+        <a class="btn ghost" href="https://wa.me/message/OPS3S4T23Z4DE1" target="_blank" rel="noopener" aria-label="Yalıkavak WhatsApp rezervasyon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.4L3 21z"/><path d="M9 9.5c.4 2 2.5 4.1 4.5 4.5l1.3-1.2-1.8-1-.8.6c-.8-.3-1.6-1.1-1.9-1.9l.6-.8-1-1.8L9 9.5z"/></svg>WhatsApp</a>
       </div>
-      <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-    </a>
+    </article>
 
-    <a class="card" href="https://www.instagram.com/siskoperihanyalikavak/" rel="noopener" target="_blank">
-      <div class="badge" aria-hidden="true">@</div>
-      <div>
-        <div class="city">Yalıkavak · Instagram</div>
-        <div class="name">Günlük hâlimiz</div>
-        <div class="url">@siskoperihanyalikavak</div>
+    <!-- ARNAVUTKÖY -->
+    <article class="venue arn">
+      <div class="bg"></div><div class="tiles"></div>
+      <div class="num"><span>02</span><span class="status"><i></i>Yakında</span></div>
+      <div class="place">İstanbul · Arnavutköy</div>
+      <h2 class="vname">Şişko Perihan <em>Arnavutköy</em></h2>
+      <p class="desc">Meyhane geleneğiyle, mum ışığında uzayan akşam sofraları.</p>
+      <p class="hours">Rezervasyon <b>11:00 – 21:00</b> · WhatsApp</p>
+      <div class="actions">
+        <a class="btn primary" aria-disabled="true" role="link" tabindex="-1">Web sitesi çok yakında</a>
+        <a class="btn ghost" href="https://www.instagram.com/sisko.perihan/" target="_blank" rel="noopener" aria-label="Arnavutköy Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>Instagram</a>
+        <a class="btn ghost" href="https://wa.me/905305909191" target="_blank" rel="noopener" aria-label="Arnavutköy WhatsApp rezervasyon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.4L3 21z"/><path d="M9 9.5c.4 2 2.5 4.1 4.5 4.5l1.3-1.2-1.8-1-.8.6c-.8-.3-1.6-1.1-1.9-1.9l.6-.8-1-1.8L9 9.5z"/></svg>WhatsApp</a>
       </div>
-      <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-    </a>
-
-    <div class="card soon" aria-label="Arnavutköy şubesi çok yakında">
-      <div class="badge" aria-hidden="true">A</div>
-      <div>
-        <div class="city">İstanbul</div>
-        <div class="name">Arnavutköy</div>
-        <div class="url">siskoperihanarnavutkoy.com</div>
-      </div>
-      <span class="pill"><i></i>Yakında</span>
-    </div>
-  </nav>
-
-  <div class="ribbon" aria-hidden="true">
-    <div class="track">
-      <span><b>✦</b>Şişko Perihan<b>✦</b>Afiyet olsun<b>✦</b>Yalıkavak<b>✦</b>Arnavutköy<b>✦</b>Sofraya hoş geldiniz</span>
-      <span><b>✦</b>Şişko Perihan<b>✦</b>Afiyet olsun<b>✦</b>Yalıkavak<b>✦</b>Arnavutköy<b>✦</b>Sofraya hoş geldiniz</span>
-    </div>
-  </div>
+    </article>
+  </section>
 
   <section class="social">
     <h2>Bizi takip edin</h2>
     <div class="chips">
-      <a class="chip" href="https://www.instagram.com/siskoperihan/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
-        @siskoperihan
-      </a>
-      <a class="chip" href="https://www.instagram.com/siskoperihanyalikavak/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
-        @siskoperihanyalikavak
-      </a>
+      <a class="chip" href="https://www.instagram.com/siskoperihan.yalikavak/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
+        @siskoperihan.yalikavak</a>
+      <a class="chip" href="https://www.instagram.com/sisko.perihan/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
+        @sisko.perihan</a>
     </div>
   </section>
 
-  <footer>© <span id="y">2026</span> Şişko Perihan</footer>
+  <footer>© <span id="y">2026</span> Şişkoperihan</footer>
 </main>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 </body>
